@@ -6,7 +6,7 @@
 
 ![XGIMI Control Bridge](docs/images/banner.svg)
 
-> **Tip:** for everyday use there is now the full integration **[ha-xgimi-h20](https://github.com/dr-apple/ha-xgimi-h20)** – local via ADB, no extra app, every picture setting. This repo is the experimental predecessor and its reverse-engineering collection.
+> **⚠️ Archived – no longer developed.** This project has been replaced by **[ha-xgimi-h20](https://github.com/dr-apple/ha-xgimi-h20)**: local via ADB, no extra app, every picture setting. Please use that integration instead. This repo stays online as the experimental predecessor and reverse-engineering collection.
 
 The Home Assistant integration version `0.1.18` is compatible with Home Assistant `2026.8` and tested against `2026.8.1`.
 
